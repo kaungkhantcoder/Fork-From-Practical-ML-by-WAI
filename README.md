@@ -1,6 +1,7 @@
 
 # Practical-Machine-Learning
-![header_image](./images/header.png)
 
+# Original Repo
+https://github.com/ML-Summer-School-by-WAI/Practical-ML-by-WAI
 
 
